@@ -1,0 +1,18 @@
+{
+  "require": [
+    "ts-node/register"
+  ],
+  "spec": [
+    "tests/**/*.test.ts"
+  ],
+  "extension": [
+    "ts"
+  ],
+  "timeout": 300000,
+  "reporter": "./helpers/csvReporter.ts",
+  "slow": 10000,
+  "bail": false,
+  "exit": true,
+  "recursive": true,
+  "color": true
+}

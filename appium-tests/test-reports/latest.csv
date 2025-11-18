@@ -1,0 +1,15 @@
+Suite,Test Name,Status,Duration (ms),Error,Timestamp
+"Authentication Tests",""before all" hook in "Authentication Tests"",FAIL,24213,"Not implemented yet for pageLoad.",2025-11-18T16:17:59.820Z
+"Cart Management Tests",""before all" hook in "Cart Management Tests"",FAIL,6900,"Not implemented yet for pageLoad.",2025-11-18T16:18:06.922Z
+"Food Browsing Tests",""before all" hook in "Food Browsing Tests"",FAIL,4888,"Not implemented yet for pageLoad.",2025-11-18T16:18:11.988Z
+"Profile Tests",""before all" hook in "Profile Tests"",FAIL,5293,"Not implemented yet for pageLoad.",2025-11-18T16:18:17.574Z
+"Smoke Tests - Critical User Journeys",""before all" hook for "Critical Path: Login → Browse → Add to Cart → View Cart → Logout"",FAIL,5357,"Not implemented yet for pageLoad.",2025-11-18T16:18:23.172Z
+
+SUMMARY
+Total Tests,5
+Passed,0
+Failed,5
+Pass Rate,0.00%
+Total Duration,47720ms
+Start Time,2025-11-18T16:17:35.596Z
+End Time,2025-11-18T16:18:23.316Z

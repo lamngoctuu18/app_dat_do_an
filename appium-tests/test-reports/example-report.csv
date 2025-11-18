@@ -1,0 +1,20 @@
+Suite,Test Name,Status,Duration (ms),Error,Timestamp
+"Smoke Tests","Critical Path: Login → Browse → Add to Cart → View Cart → Logout",PASS,25432,,2024-01-15T10:30:45.123Z
+"Smoke Tests","Quick Smoke: App Launch and Navigation",PASS,5123,,2024-01-15T10:31:10.456Z
+"Smoke Tests","Quick Smoke: Category Filtering",PASS,2345,,2024-01-15T10:31:15.789Z
+"Smoke Tests","Quick Smoke: Cart Badge Update",PASS,3456,,2024-01-15T10:31:18.012Z
+"Authentication Tests","should display splash screen and navigate to login",PASS,4567,,2024-01-15T10:31:22.345Z
+"Authentication Tests","should display demo credentials on login screen",PASS,1234,,2024-01-15T10:31:26.678Z
+"Authentication Tests","should show error for invalid email format",PASS,2345,,2024-01-15T10:31:28.901Z
+"Authentication Tests","should show error for short password",PASS,1876,,2024-01-15T10:31:31.234Z
+"Authentication Tests","should show error for empty fields",PASS,1654,,2024-01-15T10:31:33.567Z
+"Authentication Tests","should successfully login with valid credentials",PASS,3210,,2024-01-15T10:31:36.890Z
+
+SUMMARY
+Total Tests,10
+Passed,10
+Failed,0
+Pass Rate,100.00%
+Total Duration,51242ms
+Start Time,2024-01-15T10:30:00.000Z
+End Time,2024-01-15T10:31:37.000Z
